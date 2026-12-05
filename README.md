@@ -1,4 +1,4 @@
 # Hola Oriol 👋
 
 Este es mi repositorio personal para una tarea
-![OneShot](/oneshot web.png)
+![OneShot](oneshotweb.png)
